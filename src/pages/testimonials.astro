@@ -189,6 +189,15 @@ const avatarColors = [
                     ))}
                   </div>
                 )}
+                {t.highlights && t.highlights.length > 0 && (
+                  <div class="mt-2 flex flex-wrap gap-1.5">
+                    {t.highlights.map((highlight) => (
+                      <span class="inline-block text-xs bg-white/80 dark:bg-slate-900/70 text-amber-800 dark:text-amber-300 border border-amber-200 dark:border-amber-900/50 rounded-full px-2.5 py-0.5 font-medium">
+                        {highlight}
+                      </span>
+                    ))}
+                  </div>
+                )}
               </div>
             ))}
           </div>
@@ -268,6 +277,15 @@ const avatarColors = [
                   {serviceList(t.service).map((s) => (
                     <span class="inline-block text-xs bg-gray-100 dark:bg-slate-800 text-gray-600 dark:text-slate-400 rounded-full px-2.5 py-0.5 font-medium">
                       {s}
+                    </span>
+                  ))}
+                </div>
+              )}
+              {t.highlights && t.highlights.length > 0 && (
+                <div class="mt-2 flex flex-wrap gap-1.5">
+                  {t.highlights.map((highlight) => (
+                    <span class="inline-block text-xs bg-amber-50 dark:bg-amber-950/40 text-amber-800 dark:text-amber-300 border border-amber-100 dark:border-amber-900/50 rounded-full px-2.5 py-0.5 font-medium">
+                      {highlight}
                     </span>
                   ))}
                 </div>
