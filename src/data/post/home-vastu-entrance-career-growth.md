@@ -49,7 +49,7 @@ The first observation was not that the entrance had “stolen” a promotion. It
 
 A Vastu entrance review considers the doorway’s exact position, the shape of the home, and the path from the entrance to the home office. Two doors on east walls can have different bearings when measured from the centres of their respective homes.
 
-Find the centre of the house or flat on its floor plan. Stand at that point, face the main door on the home’s boundary and record the exact compass degree. Mark the line from the centre to the main door for your Vastu review. The [house-facing direction guide](../vastu/house-facing-directions/) walks through the measurement.
+Start by [finding the centre of the house or flat on its floor plan](../vastu/find-the-centre-of-a-floor-plan/). Stand at that point, face the main door on the home’s boundary and record the exact compass degree. The [entrance direction guide](../vastu/find-the-entrance-of-a-property/) shows how to mark that bearing on the plan.
 
 ### 2. The approach to the door
 

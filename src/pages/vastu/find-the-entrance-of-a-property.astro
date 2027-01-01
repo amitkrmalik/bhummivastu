@@ -1,0 +1,146 @@
+---
+import Layout from '~/layouts/PageLayout.astro';
+import HeroText from '~/components/widgets/HeroText.astro';
+import CallToAction from '~/components/widgets/CallToAction.astro';
+import { getPermalink } from '~/utils/permalinks';
+
+const metadata = {
+  title: 'Find a Property’s Entrance Direction in Vastu',
+  description:
+    'Measure your property’s main entrance direction in Vastu from the centre of its floor plan. Read the compass bearing or check it on a north-marked plan.',
+};
+---
+
+<Layout metadata={metadata}>
+  <HeroText
+    title="How to find the entrance direction of a property in Vastu"
+    subtitle="Use the centre of the plan and the main door on the property boundary to measure the entrance bearing."
+  />
+
+  <article
+    class="prose prose-md lg:prose-xl dark:prose-invert mx-auto max-w-3xl px-4 sm:px-6 prose-headings:text-heading prose-a:text-link dark:prose-a:text-default"
+  >
+    <p>
+      In BhummiVastu’s method, the main entrance direction is the compass bearing from the
+      <strong>centre of the assessed property to its main entrance</strong>. Start with the
+      <a href={getPermalink('/vastu/find-the-centre-of-a-floor-plan')}>guide to finding the centre on a floor plan</a>.
+      That marked centre is your reference point for the compass reading and the line you draw on the plan.
+    </p>
+
+    <h2>Measure from the centre with a compass</h2>
+    <ol>
+      <li>
+        <strong>Mark the main door on the same outline.</strong> Use the main doorway of the house or flat whose centre you
+        found. For a separate plot assessment, use the plot centre and identify its gate. Label any other entrances separately.
+      </li>
+      <li>
+        <strong>Stand at the marked centre and face the main door.</strong> Use the midpoint of the doorway as your reference.
+        If an internal wall blocks the view, use the line you marked on the plan to aim in the same direction.
+      </li>
+      <li>
+        <strong>Hold the compass level and record the degree.</strong> Take the reading while facing the door from the centre.
+        Write down the degree and the compass’s north reference. If nearby metal or magnetic interference makes the reading
+        unstable, use the verified plan for a cross-check.
+      </li>
+    </ol>
+
+    <h2>Read the same direction on a north-marked floor plan</h2>
+    <p>
+      This method also works when the centre falls in a wall or void. Draw a north line through the centre, parallel to
+      the verified north arrow on the plan. Draw a second line from the centre to the midpoint of the main door opening.
+      Place a full-circle protractor at the centre, align 0° with north and read <strong>clockwise from north</strong>
+      to the door line. Confirm the north arrow and outline before using the plan bearing.
+    </p>
+
+    <figure>
+      <div class="not-prose mx-auto max-w-sm px-2">
+        <div
+          class="relative aspect-[4/3] border-2 border-default/60 bg-primary/5 text-xs font-semibold text-heading sm:text-sm"
+          aria-hidden="true"
+        >
+          <span class="absolute bottom-1/2 left-1/2 top-2 border-l border-dashed border-default/70"></span>
+          <span class="absolute left-1/2 top-1 -translate-x-1/2 bg-page px-1">North · 0°</span>
+          <span class="entrance-ray bg-default"></span>
+          <span class="absolute right-0 top-[16.667%] h-7 w-1 -translate-y-1/2 bg-accent dark:bg-default"></span>
+          <span class="absolute right-2 top-[16.667%] -translate-y-full bg-page px-1">Main door</span>
+          <span
+            class="absolute left-1/2 top-1/2 size-3 -translate-x-1/2 -translate-y-1/2 rounded-full bg-accent dark:bg-default"
+          ></span>
+          <span class="absolute left-1/2 top-1/2 translate-x-2 translate-y-1 rounded bg-page px-1">Centre</span>
+          <span class="absolute left-[57%] top-[30%] rounded bg-page px-1">63.4°</span>
+        </div>
+      </div>
+      <figcaption>
+        Illustrative 8 m × 6 m plan with north up. The main door is 4 m east and 2 m north of the centre, giving a
+        bearing of about 63.4° clockwise from north.
+      </figcaption>
+    </figure>
+
+    <p>
+      Use the same reference when comparing the plan and compass. A plan with true north and a compass using magnetic
+      north can give different numbers for the same line. Keep the reference with each reading so they can be compared
+      correctly.
+    </p>
+
+    <h2>Why the exact entrance degree matters</h2>
+    <p>
+      Imagine two homes with their main doors on the east wall. One doorway is near the northern end and the other is
+      near the southern end. The line from each home’s centre to its door points at a different angle. Keep the exact
+      degree even if both homes are described as east-facing. In MahaVastu, the 32 entrance positions and the 16 zones
+      used to map the home serve different parts of the assessment.
+    </p>
+
+    <h2>What to mark before a Vastu review</h2>
+    <ul>
+      <li>Show the agreed outline, marked centre, north reference, full door opening and exact degree.</li>
+      <li>If a doorway is wide or the reading is near a sector boundary, keep the full opening marked for review.</li>
+      <li>
+        Label the rooms and their current uses. You can also mark your
+        <a href={getPermalink('/vastu/study-room-and-home-office')}>study or home-office desk</a> on the same oriented plan.
+      </li>
+    </ul>
+
+    <h2>References</h2>
+    <ul>
+      <li>
+        <a href="https://mahavastu.com/faqs-checkmyvastu/">MahaVastu guidance on orienting and zoning a floor plan</a>
+      </li>
+      <li><a href="https://www.youtube.com/watch?v=-a6gYalJikI">MahaVastu teaching on 32 entrance positions</a></li>
+      <li>
+        <a href="https://www.ncei.noaa.gov/products/magnetic-declination">NOAA explanation of true and magnetic north</a
+        >
+      </li>
+      <li>
+        <a href="https://www.ufv.ca/media/assets/geoscience/student-handbook/Geographic-Techniques.pdf#page=28"
+          >University of the Fraser Valley guidance on measuring plan bearings with a protractor</a
+        >
+      </li>
+      <li>
+        <a href="https://support.apple.com/guide/iphone/compass-iph1ac0b663/ios"
+          >Apple guidance on compass readings and interference</a
+        >
+      </li>
+    </ul>
+  </article>
+
+  <CallToAction
+    title="Review your home’s entrance"
+    subtitle="Share your floor plan with the centre, main door, north reference and measured entrance degree marked."
+    actions={[
+      { text: 'Explore Residential Vastu', href: getPermalink('/services/residential-vastu'), variant: 'primary' },
+    ]}
+  />
+</Layout>
+
+<style>
+  /* The example doorway is 4 m east and 2 m north of the centre. */
+  .entrance-ray {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 55.9%;
+    height: 2px;
+    transform: rotate(-26.565deg);
+    transform-origin: left center;
+  }
+</style>

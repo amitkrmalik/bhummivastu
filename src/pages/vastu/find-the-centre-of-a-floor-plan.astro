@@ -1,0 +1,184 @@
+---
+import Layout from '~/layouts/PageLayout.astro';
+import HeroText from '~/components/widgets/HeroText.astro';
+import CallToAction from '~/components/widgets/CallToAction.astro';
+import { getPermalink } from '~/utils/permalinks';
+
+const metadata = {
+  title: 'How to Find the Centre of a House Plan in Vastu',
+  description:
+    'Find the centre of a house, flat or plot on a scaled plan. Use diagonals for rectangles and a worked area-weighted example for an L-shaped floor plan.',
+};
+---
+
+<Layout metadata={metadata}>
+  <HeroText
+    title="How to find the centre of a house plan in Vastu"
+    subtitle="Start with the right boundary, then mark the centre of a house, flat or plot on a scaled plan."
+  />
+
+  <article
+    class="prose prose-md lg:prose-xl dark:prose-invert mx-auto max-w-3xl px-4 sm:px-6 prose-headings:text-heading prose-a:text-link dark:prose-a:text-default"
+  >
+    <p>
+      For a square or rectangular floor plan, draw a line between each pair of opposite corners. The lines cross at the
+      geometric centre of that outline. For an irregular plan, confirm which areas belong in the outline first. The
+      outline you choose determines the point you will use to measure the entrance and map the rooms.
+    </p>
+
+    <h2>Choose the boundary you are assessing</h2>
+    <p>Use a scaled drawing that matches the property. Trace the relevant outline on a copy of the plan.</p>
+    <ul>
+      <li><strong>House.</strong> For the home’s entrance, use the building outline agreed for the assessment.</li>
+      <li>
+        <strong>Flat.</strong> Trace the unit and label its main door. Mark the common corridor and lift lobby separately.
+      </li>
+      <li>
+        <strong>Plot.</strong> Use the legal plot boundary from the survey plan. Mark the plot gate and building entrance
+        separately.
+      </li>
+    </ul>
+    <p>
+      Label balconies, terraces, open courtyards, shafts and extensions so the consultant can confirm how to treat them.
+      For a home with different outlines on different floors, provide each plan and identify the floor with the main
+      entrance. Small boundary changes can shift the centre, so record what you include.
+    </p>
+
+    <h2>Draw diagonals on a square or rectangular plan</h2>
+    <ol>
+      <li>Mark the four corners of the agreed rectangular outline.</li>
+      <li>Use a ruler to join opposite corners with two straight lines.</li>
+      <li>
+        Mark their intersection as the centre. Use the distances from two adjoining sides to locate the same spot in the
+        home.
+      </li>
+    </ol>
+
+    <figure>
+      <div class="not-prose mx-auto max-w-sm px-2">
+        <div class="relative aspect-[4/3] overflow-hidden border-2 border-default/60 bg-primary/5" aria-hidden="true">
+          <span class="diagonal bg-default"></span>
+          <span class="diagonal diagonal-rising bg-default"></span>
+          <span
+            class="absolute left-1/2 top-1/2 size-3 -translate-x-1/2 -translate-y-1/2 rounded-full bg-accent dark:bg-default"
+          ></span>
+          <span
+            class="absolute left-1/2 top-1/2 translate-x-2 translate-y-1 rounded bg-page px-1 text-sm font-semibold text-heading"
+            >Centre</span
+          >
+        </div>
+      </div>
+      <figcaption>
+        An illustrative 8 m × 6 m rectangle. The centre is 4 m across and 3 m up from the lower-left corner.
+      </figcaption>
+    </figure>
+
+    <h2>Check the geometric centre of an L-shaped outline</h2>
+    <p>
+      Once the outline is agreed, divide it into non-overlapping rectangles. Find the centre and area of each rectangle.
+      Measure their horizontal and vertical positions from the same starting point, then average each coordinate using
+      the areas as weights. This gives the <strong>area centroid</strong>, or geometric centre of the traced shape.
+    </p>
+
+    <figure>
+      <div class="not-prose mx-auto max-w-sm px-2">
+        <div
+          class="relative grid aspect-[4/3] grid-cols-2 grid-rows-[2fr_1fr] text-center text-xs font-semibold text-heading sm:text-sm"
+          aria-hidden="true"
+        >
+          <div class="row-span-2 flex items-start justify-center border-2 border-default/60 bg-primary/5 px-1 pt-3">
+            A · 4 m × 6 m
+          </div>
+          <div
+            class="flex items-center justify-center border-r border-t border-dashed border-default/40 px-1 text-muted"
+          >
+            Outside outline
+          </div>
+          <div class="flex items-center justify-center border-2 border-l-0 border-default/60 bg-primary/10 px-1">
+            B · 4 m × 2 m
+          </div>
+          <span
+            class="absolute left-[37.5%] top-[58.333%] size-3 -translate-x-1/2 -translate-y-1/2 rounded-full bg-accent dark:bg-default"
+          ></span>
+          <span class="absolute left-[37.5%] top-[58.333%] -translate-x-full -translate-y-full rounded bg-page px-1"
+            >Centre</span
+          >
+        </div>
+      </div>
+      <figcaption>
+        An illustrative L-shaped plan. Rectangle B adjoins the lower-right side of A. Measure across and up from the
+        drawing’s lower-left corner.
+      </figcaption>
+    </figure>
+
+    <ul>
+      <li>Rectangle A has an area of 24 m² and a centre 2 m across and 3 m up.</li>
+      <li>Rectangle B has an area of 8 m² and a centre 6 m across and 1 m up.</li>
+      <li>
+        The combined centre is <strong>3 m across</strong>
+        <span>(24 × 2 + 8 × 6) ÷ 32</span> and <strong>2.5 m up</strong>
+        <span>(24 × 3 + 8 × 1) ÷ 32</span>.
+      </li>
+    </ul>
+    <p>
+      The calculation gives the centre of the outline you traced. Practitioners use different conventions for irregular
+      plans. For example, completing this L-shape to an 8 m × 6 m reference rectangle would give a centre 4 m across and
+      3 m up. That calculation uses the completed rectangle as its boundary. Confirm the outline and method for the
+      Vastu assessment before choosing the reference point. If the agreed centre falls in a void or outside the traced
+      outline, keep it marked on the plan for the entrance calculation.
+    </p>
+
+    <h2>Measure the main entrance from the marked centre</h2>
+    <p>
+      Once the centre and north reference are confirmed, follow the
+      <a href={getPermalink('/vastu/find-the-entrance-of-a-property')}>property entrance direction guide</a>
+      to draw the line to the main door and record its exact bearing.
+    </p>
+
+    <h2>References</h2>
+    <ul>
+      <li>
+        <a href="https://mahavastu.com/faqs-checkmyvastu/"
+          >MahaVastu guidance on locating the centre and gridding a scaled plan</a
+        >
+      </li>
+      <li>
+        <a href="https://learninglab.rmit.edu.au/physics/advanced-dynamics-statics/centroids/"
+          >RMIT University’s guide to geometric centroids</a
+        >
+      </li>
+      <li>
+        <a href="https://engineeringstatics.org/composite-parts.html"
+          >Engineering Statics on combining areas and accounting for cutouts</a
+        >
+      </li>
+      <li>
+        <a href="https://vedicology.com/brahmasthan/">Vedicology on centre conventions for different floor plans</a>
+      </li>
+    </ul>
+  </article>
+
+  <CallToAction
+    title="Review your home’s floor plan"
+    subtitle="Share the floor plan, the outline you traced and any balconies, courtyards or extensions that need a closer look."
+    actions={[
+      { text: 'Explore Residential Vastu', href: getPermalink('/services/residential-vastu'), variant: 'primary' },
+    ]}
+  />
+</Layout>
+
+<style>
+  /* The illustrated rectangle is 8 by 6. Each diagonal is 10 units long. */
+  .diagonal {
+    position: absolute;
+    top: 50%;
+    left: -12.5%;
+    width: 125%;
+    height: 1px;
+    transform: rotate(36.87deg);
+  }
+
+  .diagonal-rising {
+    transform: rotate(-36.87deg);
+  }
+</style>
