@@ -5,7 +5,6 @@ import { defineConfig } from 'astro/config';
 
 import { unified } from '@astrojs/markdown-remark';
 
-import sitemap from '@astrojs/sitemap';
 import tailwindcss from '@tailwindcss/vite';
 import mdx from '@astrojs/mdx';
 import partytown from '@astrojs/partytown';
@@ -14,6 +13,7 @@ import compress from 'astro-compress';
 import type { AstroIntegration } from 'astro';
 
 import astrowind from './vendor/integration';
+import canonicalSitemap from './vendor/integration/canonical-sitemap';
 
 import { readingTimeRemarkPlugin, responsiveTablesRehypePlugin, lazyImagesRehypePlugin } from './src/utils/frontmatter';
 
@@ -34,11 +34,10 @@ export default defineConfig({
 
   output: 'static',
 
-  // Match vercel.json / config.yaml — no trailing slashes
-  trailingSlash: 'never',
+  // GitHub Pages serves directory index pages at URLs with a trailing slash.
+  trailingSlash: 'always',
 
   integrations: [
-    sitemap(),
     mdx(),
     icon({
       include: {
@@ -77,6 +76,7 @@ export default defineConfig({
       Logger: 1,
     }),
 
+    canonicalSitemap(),
     astrowind({
       config: './src/config.yaml',
     }),

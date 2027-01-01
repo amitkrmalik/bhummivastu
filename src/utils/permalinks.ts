@@ -28,20 +28,16 @@ export const TAG_BASE = cleanSlug(APP_BLOG?.tag?.pathname) || 'tag';
 export const POST_PERMALINK_PATTERN = trimSlash(APP_BLOG?.post?.permalink || `${BLOG_BASE}/%slug%`);
 
 /** */
-export const getCanonical = (path = ''): string | URL => {
-  const url = String(new URL(path, SITE.site));
-  if (SITE.trailingSlash == false && path && url.endsWith('/')) {
-    return url.slice(0, -1);
-  } else if (SITE.trailingSlash == true && path && !url.endsWith('/')) {
-    return url + '/';
+export const getCanonical = (path = ''): string => {
+  const url = new URL(path, SITE.site);
+  if (url.pathname !== '/') {
+    url.pathname = '/' + trimSlash(url.pathname) + (SITE.trailingSlash ? '/' : '');
   }
-  return url;
+  return url.href;
 };
 
 /** */
 export const getPermalink = (slug = '', type = 'page'): string => {
-  let permalink: string;
-
   if (
     slug.startsWith('https://') ||
     slug.startsWith('http://') ||
@@ -52,38 +48,37 @@ export const getPermalink = (slug = '', type = 'page'): string => {
     return slug;
   }
 
+  const suffixStart = slug.search(/[?#]/);
+  const pathname = suffixStart < 0 ? slug : slug.slice(0, suffixStart);
+  const suffix = suffixStart < 0 ? '' : slug.slice(suffixStart);
+  let permalink: string;
+
   switch (type) {
     case 'home':
-      permalink = getHomePermalink();
-      break;
+      return getHomePermalink() + suffix;
 
     case 'blog':
-      permalink = getBlogPermalink();
-      break;
+      return getBlogPermalink() + suffix;
 
     case 'asset':
-      permalink = getAsset(slug);
-      break;
+      return getAsset(pathname) + suffix;
 
     case 'category':
-      permalink = createPath(CATEGORY_BASE, trimSlash(slug));
+      permalink = createPath(CATEGORY_BASE, pathname);
       break;
 
     case 'tag':
-      permalink = createPath(TAG_BASE, trimSlash(slug));
+      permalink = createPath(TAG_BASE, pathname);
       break;
 
     case 'post':
-      permalink = createPath(trimSlash(slug));
-      break;
-
     case 'page':
     default:
-      permalink = createPath(slug);
+      permalink = createPath(pathname);
       break;
   }
 
-  return definitivePermalink(permalink);
+  return definitivePermalink(permalink) + suffix;
 };
 
 /** */

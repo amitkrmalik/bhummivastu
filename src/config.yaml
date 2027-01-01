@@ -3,7 +3,7 @@ site:
   # site: 'https://amitkrmalik.github.io/bhummivastu'
   site: 'https://www.bhummivastu.com'
   # base: '/bhummivastu'
-  trailingSlash: false
+  trailingSlash: true
 
   googleSiteVerificationId: mdYML70cGjzyfx02JIPIN3I6C5km2qbtplNIxgPa9Vs
   social:

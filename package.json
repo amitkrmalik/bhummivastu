@@ -13,6 +13,7 @@
     "build": "astro build",
     "preview": "astro preview",
     "astro": "astro",
+    "test:indexing": "node scripts/check-indexing.mjs",
     "test:share-metadata": "node scripts/check-share-metadata.mjs",
     "test:pricing-copy": "node scripts/check-pricing-copy.mjs",
     "seo:audit": "node scripts/seo-audit.mjs",
