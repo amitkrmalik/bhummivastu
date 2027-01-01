@@ -27,7 +27,7 @@ Feeling mentally scattered and struggling to focus on your studies? **Vastu Shas
 
 ## Harness the Power of the West-South-West Zone
 
-One traditional Vastu recommendation for students involves the **West-South-West (WSW) zone** of your home. In MahaVastu, this zone is associated with education and skills development. If it fits your family’s practice, **place an image or idol of Maa Sarasvati** in this area as a symbol of wisdom and learning.
+One traditional Vastu recommendation for students involves the **West-South-West (WSW) zone** of your home. In Vastu shastra, this zone is associated with education and skills development. If it fits your family’s practice, **place an image or idol of Maa Sarasvati** in this area as a symbol of wisdom and learning.
 
 ## Keep the Energy Clear — Declutter the WSW Zone
 

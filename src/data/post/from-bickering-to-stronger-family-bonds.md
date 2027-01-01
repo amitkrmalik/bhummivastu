@@ -14,7 +14,6 @@ contentWorkflow:
   claimStatus: verifiable
   humanized: true
   claimReferences:
-    - MahaVastu 16-zone principles and directional mapping practice
     - Field observations from residential Vastu consultations
 tags:
   - vastu for family harmony
