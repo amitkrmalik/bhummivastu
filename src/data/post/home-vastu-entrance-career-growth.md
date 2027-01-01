@@ -17,7 +17,6 @@ contentWorkflow:
   claimReferences:
     - https://mahavastu.com/faqs-checkmyvastu/
     - https://mahavastu.com/wp-content/uploads/2022/12/MahaVastu-16Zones-Audit-Suggestions.pdf
-    - https://vastukimaya.com/blog/how-a-vastu-consultant-uses-a-compass/
 tags:
   - home vastu
   - vastu for career growth
@@ -48,9 +47,9 @@ The first observation was not that the entrance had “stolen” a promotion. It
 
 ### 1. Direction and exact placement
 
-A Vastu entrance review considers the doorway’s exact position, the shape of the home, and the path from the entrance to the home office. Two doors can both face east and occupy different positions on their floor plans.
+A Vastu entrance review considers the doorway’s exact position, the shape of the home, and the path from the entrance to the home office. Two doors on east walls can have different bearings when measured from the centres of their respective homes.
 
-Record the direction you face when looking straight out from inside the main door. On the north-marked floor plan, locate the doorway in relation to the centre of the home. Use the [house-facing direction guide](../vastu/house-facing-directions/) to record those details separately. Label the home-office door separately if it matters to the layout.
+Find the centre of the house or flat on its floor plan. Stand at that point, face the main door on the home’s boundary and record the exact compass degree. Mark the line from the centre to the main door for your Vastu review. The [house-facing direction guide](../vastu/house-facing-directions/) walks through the measurement.
 
 ### 2. The approach to the door
 
@@ -97,7 +96,7 @@ Vastu can help you reflect on how a space supports your routine. It cannot repla
 
 ## A simple first step
 
-Mark the main doorway and its outward bearing on your floor plan. Then walk toward the door as a visitor would. Notice the light, the path, the door movement, the nameplate, and the first impression.
+Mark the home’s centre, the main doorway and the compass degree from the centre to the door. Then walk toward the door as a visitor would. Notice the light, the path, the door movement, the nameplate, and the first impression.
 
 If the entrance feels dark, crowded, or difficult to use, begin by clearing and maintaining it. A thoughtful entrance review can be a practical first step toward a more organised and welcoming home-work environment.
 
