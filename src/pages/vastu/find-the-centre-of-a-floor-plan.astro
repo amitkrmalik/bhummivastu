@@ -7,151 +7,72 @@ import { getPermalink } from '~/utils/permalinks';
 const metadata = {
   title: 'How to Find the Centre of a House Plan in Vastu',
   description:
-    'Find the centre of a house, flat or plot for Vastu. Draw diagonals on a rectangular plan or try a card cutout for an L-shaped layout.',
+    'Find the centre of your house or flat on a floor plan. Follow simple steps for a square or rectangular home and see what to do with an L-shaped plan.',
 };
 ---
 
 <Layout metadata={metadata}>
   <HeroText
     title="How to find the centre of a house plan in Vastu"
-    subtitle="Start with the right boundary, then mark the centre of a house, flat or plot on a scaled plan."
+    subtitle="On a square or rectangular plan, join the opposite corners. Where the lines cross is the centre."
   />
 
   <article
     class="prose prose-md lg:prose-xl dark:prose-invert mx-auto max-w-3xl px-4 sm:px-6 prose-headings:text-heading prose-a:text-link dark:prose-a:text-default"
   >
-    <p>
-      For a square or rectangular floor plan, draw a line between each pair of opposite corners. The lines cross at the
-      centre of that outline. For an irregular plan, confirm which areas belong in the outline first. In Vastu, this
-      centre is the point from which you measure the entrance and mark the directional zones.
-    </p>
-
-    <h2>Choose the boundary you are assessing</h2>
-    <p>Use a scaled drawing that matches the property. Trace the relevant outline on a copy of the plan.</p>
-    <ul>
-      <li><strong>House.</strong> For the home’s entrance, use the building outline agreed for the assessment.</li>
+    <h2>Mark the centre of a square or rectangular home</h2>
+    <ol>
+      <li><strong>Trace the outside edge of your home</strong> on a copy of a floor plan drawn to scale.</li>
       <li>
-        <strong>Flat.</strong> Trace the unit and label its main door. Mark the common corridor and lift lobby separately.
+        <strong>Draw a straight line</strong> from one corner to the opposite corner. Join the other two corners the same
+        way.
+      </li>
+      <li><strong>Mark the spot where the lines cross.</strong> That’s the centre of the shape you traced.</li>
+    </ol>
+    <p>Look at where the mark falls on the plan. Use nearby walls or doorways to find the same spot in your home.</p>
+
+    <h2>Which edge should I trace?</h2>
+    <ul>
+      <li>
+        <strong>For a flat,</strong> start with the outline of your own unit. Leave the shared hallway and lift lobby outside
+        it.
       </li>
       <li>
-        <strong>Plot.</strong> Use the legal plot boundary from the survey plan. Mark the plot gate and building entrance
-        separately.
+        <strong>For a house,</strong> start with the outside edge of the house. Use the site survey boundary when you’re checking
+        the plot itself.
       </li>
     </ul>
     <p>
-      Label balconies, terraces, open courtyards, shafts and extensions so the consultant can confirm how to treat them.
-      For a home with different outlines on different floors, provide each plan and identify the floor with the main
-      entrance. Small boundary changes can shift the centre, so record what you include.
+      Label any balcony, open courtyard or extension on the plan. Including one can move the centre, so check which
+      areas belong in your outline before marking it. If your home changes shape from floor to floor, keep each floor
+      plan handy and mark the floor with the main door.
     </p>
 
-    <h2>Draw diagonals on a square or rectangular plan</h2>
+    <h2>What if my home is L-shaped?</h2>
+    <p>Once you’ve settled on the outline, you can find the balance point of that shape with a piece of card.</p>
     <ol>
-      <li>Mark the four corners of the agreed rectangular outline.</li>
-      <li>Use a ruler to join opposite corners with two straight lines.</li>
       <li>
-        Mark their intersection as the centre. Use the distances from two adjoining sides to locate the same spot in the
-        home.
+        Copy the outline from the floor plan onto a piece of card that’s the same thickness throughout. Cut out the
+        shape.
       </li>
+      <li>
+        Hang the card by one spot near its edge. From the same spot, hang a string with a small weight and draw along
+        the string.
+      </li>
+      <li>Repeat from a different spot so the lines cross. Copy that mark back onto your plan.</li>
     </ol>
-
-    <figure>
-      <div class="not-prose mx-auto max-w-sm px-2">
-        <div class="relative aspect-[4/3] overflow-hidden border-2 border-default/60 bg-primary/5" aria-hidden="true">
-          <span class="diagonal bg-default"></span>
-          <span class="diagonal diagonal-rising bg-default"></span>
-          <span
-            class="absolute left-1/2 top-1/2 size-3 -translate-x-1/2 -translate-y-1/2 rounded-full bg-accent dark:bg-default"
-          ></span>
-          <span
-            class="absolute left-1/2 top-1/2 translate-x-2 translate-y-1 rounded bg-page px-1 text-sm font-semibold text-heading"
-            >Centre</span
-          >
-        </div>
-      </div>
-      <figcaption>The diagonals meet at the centre of this rectangular floor plan.</figcaption>
-    </figure>
-
-    <h2>Try a card cutout for an L-shaped plan</h2>
     <p>
-      Look at the two arms of the L. The larger part of the outline draws the balance point toward it. You can mark that
-      point with a card cutout once you have agreed on the outline for the Vastu assessment.
-    </p>
-    <ol>
-      <li>Trace the agreed outline from the scaled plan onto a piece of card of even thickness, then cut it out.</li>
-      <li>
-        Hang the cutout freely from one point on its edge. Hang a weighted thread from the same point and trace the line
-        it makes on the card.
-      </li>
-      <li>
-        Repeat from another edge so the two lines cross. Mark their intersection as the balance point and transfer it to
-        your plan.
-      </li>
-    </ol>
-
-    <figure>
-      <div class="not-prose mx-auto max-w-sm px-2">
-        <div
-          class="relative grid aspect-[4/3] grid-cols-2 grid-rows-[2fr_1fr] text-center text-xs font-semibold text-heading sm:text-sm"
-          aria-hidden="true"
-        >
-          <div class="row-span-2 flex items-start justify-center border-2 border-default/60 bg-primary/5 px-1 pt-3">
-            Larger section
-          </div>
-          <div
-            class="flex items-center justify-center border-r border-t border-dashed border-default/40 px-1 text-muted"
-          >
-            Outside outline
-          </div>
-          <div class="flex items-center justify-center border-2 border-l-0 border-default/60 bg-primary/10 px-1">
-            Smaller section
-          </div>
-          <span
-            class="absolute left-[37.5%] top-[58.333%] size-3 -translate-x-1/2 -translate-y-1/2 rounded-full bg-accent dark:bg-default"
-          ></span>
-          <span class="absolute left-[37.5%] top-[58.333%] -translate-x-full -translate-y-full rounded bg-page px-1"
-            >Centre</span
-          >
-        </div>
-      </div>
-      <figcaption>The balance point sits toward the larger section of this L-shaped outline.</figcaption>
-    </figure>
-
-    <p>
-      Some Vastu practitioners draw a reference rectangle around an irregular outline. On this plan, filling the missing
-      corner on paper shifts the centre toward that corner. Confirm which outline to use before assessing the entrance.
-      If the agreed centre falls in a void or outside the footprint, leave it marked on the plan and take the bearing
-      from the drawing.
-    </p>
-
-    <h2>Measure the main entrance from the marked centre</h2>
-    <p>
-      Once the centre and north reference are confirmed, follow the
-      <a href={getPermalink('/vastu/find-the-entrance-of-a-property')}>property entrance direction guide</a>
-      to draw the line to the main door and record its exact bearing.
+      If you’re unsure which edge to use, or the mark falls in a wall or outside the home, keep it on the plan for a
+      review. The same point is your starting place for
+      <a href={getPermalink('/vastu/find-the-entrance-of-a-property')}>finding the entrance direction</a>.
     </p>
   </article>
 
   <CallToAction
     title="Review your home’s floor plan"
-    subtitle="Share the floor plan, the outline you traced and any balconies, courtyards or extensions that need a closer look."
+    subtitle="Share your floor plan and the outline you traced."
     actions={[
       { text: 'Explore Residential Vastu', href: getPermalink('/services/residential-vastu'), variant: 'primary' },
     ]}
   />
 </Layout>
-
-<style>
-  /* The illustrated rectangle is 8 by 6. Each diagonal is 10 units long. */
-  .diagonal {
-    position: absolute;
-    top: 50%;
-    left: -12.5%;
-    width: 125%;
-    height: 1px;
-    transform: rotate(36.87deg);
-  }
-
-  .diagonal-rising {
-    transform: rotate(-36.87deg);
-  }
-</style>

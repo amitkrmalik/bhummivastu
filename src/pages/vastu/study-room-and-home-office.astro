@@ -7,95 +7,61 @@ import { getPermalink } from '~/utils/permalinks';
 const metadata = {
   title: 'Study Room Vastu for Desk Direction & Home Offices',
   description:
-    'Map your study or home office on a floor plan, check which way you face at your desk, and find practical desk layouts for bedrooms, shared rooms, and flats.',
+    'Check where your study or home-office desk sits in your home and which way you face when you sit down. Find tips for shared rooms and small flats.',
 };
 ---
 
 <Layout metadata={metadata}>
   <HeroText
     title="Vastu for the study room and home office"
-    subtitle="How to review the room’s location, the direction you face at the desk, and what works in a shared space."
+    subtitle="Start with two questions. Where is your desk in the home? Which way do you face when you sit down?"
   />
 
   <article
     class="prose prose-md lg:prose-xl dark:prose-invert mx-auto max-w-3xl px-4 sm:px-6 prose-headings:text-heading prose-a:text-link dark:prose-a:text-default"
   >
+    <h2>Where is your desk in the home?</h2>
     <p>
-      Start by recording <strong>where the chair and desk sit in the home</strong> and
-      <strong>which way you face when seated</strong>. A desk can sit in the west-south-west part of a home while the
-      person at it faces east. Use the
-      <a href={getPermalink('/vastu/find-the-centre-of-a-floor-plan')}>floor-plan centre guide</a> to mark the home’s centre,
-      then confirm the north reference before mapping the desk.
+      On your floor plan,
+      <a href={getPermalink('/vastu/find-the-centre-of-a-floor-plan')}>mark the centre of your home</a>. Check which way
+      is north, then mark the spot where you actually sit. This helps when a room covers more than one part of the home.
+    </p>
+    <p>
+      In MahaVastu, the area between west and south-west, called <strong>west-south-west</strong>, is associated with
+      learning. If there’s room for a student’s desk in that part of your home, try it as one possible spot. For ideas
+      on setting up the desk and bookshelf together, see our
+      <a href={getPermalink('/supercharge-your-studies-vastu-tips-for-students', 'post')}>Vastu tips for students</a>.
     </p>
 
-    <h2>Where can a study table go?</h2>
+    <h2>Which way do you face when you sit down?</h2>
     <p>
-      In MahaVastu guidance for students preparing for competitive exams, Khushdeep Bansal discusses a study-table
-      location between west and south-west, an area referred to as <strong>west-south-west (WSW)</strong> in the 16-zone framework.
-      Treat this as one location to assess on the home’s floor plan. If a room spans more than one zone, mark where the student
-      actually sits.
-    </p>
-    <p>
-      You may also encounter traditional advice to <strong>face north or east while studying</strong>. That advice
-      describes the seated heading. Try a heading that your layout can accommodate with comfortable writing light and
-      enough room to pull out the chair. If the furniture is fixed, keep the usable setup and record the direction for a
-      personal review.
+      Sit in the chair as you normally would. Check the direction you look when you look straight ahead. Traditional
+      Vastu guidance often suggests <strong>facing north or east while studying</strong>. A student can sit in the
+      west-south-west part of the home and still face east at the desk.
     </p>
 
-    <h2>How to review a home-office desk</h2>
-    <p>
-      Start with the kind of work you do. A desk used mainly for video calls needs a spot with fewer interruptions,
-      while a screen-heavy setup needs a comfortable viewing position and a way to control glare. Mark your chair,
-      window, door and main screen on the plan before comparing possible desk positions.
-    </p>
-    <ol>
-      <li>Try a position that gives you space to sit comfortably and leaves the doorway and walking route clear.</li>
-      <li>
-        Put the main screen straight ahead. Where the layout allows, place the screen at right angles to the window to
-        reduce glare.
-      </li>
-      <li>
-        Sit at the desk in your usual position and note which way you face. Record that bearing alongside the desk’s
-        zone on the plan.
-      </li>
-    </ol>
-    <p>
-      If your setup includes a desktop tower or a router, use the
-      <a href={getPermalink('/vastu-gaming-pc-router-home-server', 'post')}>home technology placement guide</a>
-      for equipment-specific considerations.
-    </p>
-
-    <h2>Make a shared room or rented flat work</h2>
+    <h2>Make your desk work in the room you have</h2>
     <ul>
       <li>
-        <strong>For a desk in a bedroom,</strong> choose a spot with room to move the chair and reach the bed or wardrobe.
-        At the end of the workday, put away the laptop or books to free the surface.
+        <strong>For a home office,</strong> choose a quiet spot for calls and turn your screen if the window reflects in it.
       </li>
+      <li><strong>For a desk in a bedroom,</strong> leave enough space to pull out the chair and open the wardrobe.</li>
       <li>
-        <strong>At a shared dining table,</strong> keep a tray with the materials you use each day, then clear the table when
-        the session ends.
-      </li>
-      <li>
-        <strong>At a built-in desk,</strong> try a task lamp, adjust screen glare, or move loose storage before considering
-        changes to the room.
+        <strong>For a shared table or fixed desk,</strong> check the light where you sit and keep the things you use most
+        within reach.
       </li>
     </ul>
     <p>
-      For a learner’s desk and bookshelf, see our
-      <a href={getPermalink('/supercharge-your-studies-vastu-tips-for-students', 'post')}>Vastu tips for students</a>
-      on using the west-south-west and south-west zones.
+      If your desk has to stay where it is, mark it on the plan and note which way you face. Both details help us review
+      the setup you use every day.
     </p>
   </article>
 
   <CallToAction
     title="Review your study or home-office layout"
-    subtitle="Share a floor plan showing the desk, door and windows as part of a Residential Vastu consultation."
+    subtitle="Share a floor plan showing where you sit and which way you face."
     actions={[
-      {
-        text: 'Explore Residential Vastu',
-        href: getPermalink('/services/residential-vastu'),
-        variant: 'primary',
-      },
+      { text: 'Explore Residential Vastu', href: getPermalink('/services/residential-vastu'), variant: 'primary' },
     ]}
   />
 </Layout>
