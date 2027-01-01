@@ -1,0 +1,131 @@
+---
+import Layout from '~/layouts/PageLayout.astro';
+import HeroText from '~/components/widgets/HeroText.astro';
+import CallToAction from '~/components/widgets/CallToAction.astro';
+import { getPermalink } from '~/utils/permalinks';
+
+const metadata = {
+  title: 'House-Facing Vastu for North, East, South & West',
+  description:
+    'Learn how to check house-facing direction, record the main door bearing, and read a floor plan for north-, east-, south-, and west-facing homes and flats.',
+};
+---
+
+<Layout metadata={metadata}>
+  <HeroText
+    title="How to check your house-facing direction in Vastu"
+    subtitle="A floor-plan guide for north-, east-, south-, and west-facing houses and apartments."
+  />
+
+  <article
+    class="prose prose-md lg:prose-xl dark:prose-invert mx-auto max-w-3xl px-4 sm:px-6 prose-headings:text-heading prose-a:text-link dark:prose-a:text-default"
+  >
+    <p>
+      For a first check, stand just inside the main door and face straight out, square to the doorway. The compass
+      reading in that direction is your <strong>door’s outward bearing</strong>. Compare it with the front of the house
+      on a north-marked floor plan. When the door opens in a different direction from the front wall, write down both
+      bearings.
+    </p>
+
+    <h2>Three details a facing label leaves out</h2>
+    <ul>
+      <li><strong>House frontage</strong> is the direction the front of the house faces.</li>
+      <li>
+        <strong>Door bearing</strong> is the direction you look when standing inside and facing straight out through the opening.
+        Measure straight across the threshold with the door open.
+      </li>
+      <li>
+        <strong>Entrance position</strong> is where the doorway sits on the floor plan in relation to the centre of the home.
+        In the MahaVastu framework, a practitioner maps the home’s 16 zones and assesses the entrance using a separate set
+        of 32 entrance positions.
+      </li>
+    </ul>
+    <p>
+      In a flat, use the door into your unit for the door reading. Mark the balcony, shared corridor and society gate
+      separately if they help explain the layout. For a corner plot or a home with two entrances, label the front wall,
+      the road sides and the door residents use most.
+    </p>
+
+    <h2>How to check the direction and mark your floor plan</h2>
+    <ol>
+      <li>
+        Get the plan for your house or unit and find its north arrow. Confirm where north is if the arrow is missing or
+        the plan is unclear.
+      </li>
+      <li>
+        Take the outward door reading with the compass held level. Repeat the reading a few steps away from steel
+        frames, lift enclosures or magnetic phone cases, keeping the compass pointed along the same line. If the
+        readings vary, keep them for review before assigning a direction.
+      </li>
+      <li>
+        Write down the degree reading and whether the device is set to magnetic or true north. Use the same north
+        reference when comparing compass readings with the plan.
+      </li>
+      <li>
+        Mark the door, its outward arrow and the current use of each room. Keep the exact degree if the door faces
+        diagonally or close to a boundary between directions.
+      </li>
+    </ol>
+    <p>
+      For reference, the four cardinal bearings are <strong
+        >north at 0° (or 360°), east at 90°, south at 180° and west at 270°</strong
+      >. These are reference bearings. A full Vastu review places the actual entrance on the oriented floor plan and
+      looks at the rooms and their uses together.
+    </p>
+
+    <h2>Why two east-facing doors can be assessed differently</h2>
+    <p>
+      Imagine two homes with east-facing doors. One door sits toward the northern end of the east wall and the other
+      sits toward the southern end of that wall. Both occupants face east as they look out. The doors fall in different
+      positions on their respective plans, so a consultant reviews each layout separately. The same reasoning applies to
+      a south-facing or west-facing home. Its facing alone is insufficient for a Vastu verdict or a decision to buy.
+    </p>
+    <h2>What to check on a floor plan for any facing</h2>
+    <ul>
+      <li>Use a plan that matches the home as built, including any changes to doors or room use.</li>
+      <li>
+        Mark the kitchen, bedrooms, bathrooms, stairs and any
+        <a href={getPermalink('/vastu/study-room-and-home-office')}>study or home-office desk</a>. Include the plan for
+        each relevant floor.
+      </li>
+      <li>
+        Label fixed features, such as plumbing or a built-in desk, and note which changes are practical for you. This
+        helps the consultation focus on recommendations you can use.
+      </li>
+    </ul>
+
+    <h2>References</h2>
+    <ul>
+      <li>
+        <a href="https://mahavastu.com/faqs-checkmyvastu/">MahaVastu guidance on orienting and zoning a floor plan</a>
+      </li>
+      <li>
+        <a href="https://vastukimaya.com/blog/how-a-vastu-consultant-uses-a-compass/"
+          >Compass readings at a doorway and around the home</a
+        >
+      </li>
+      <li>
+        <a href="https://mahavastu.com/wp-content/uploads/2022/12/MahaVastu-16Zones-Audit-Suggestions.pdf"
+          >MahaVastu audit sheet with separate facing and entry fields</a
+        >
+      </li>
+      <li><a href="https://www.youtube.com/watch?v=-a6gYalJikI">MahaVastu teaching on 32 entrance positions</a></li>
+      <li>
+        <a href="https://www.ncei.noaa.gov/products/magnetic-declination">NOAA explanation of true and magnetic north</a
+        >
+      </li>
+    </ul>
+  </article>
+
+  <CallToAction
+    title="Want help reading your floor plan?"
+    subtitle="Share the plan and the door readings you have for a review of your home or apartment."
+    actions={[
+      {
+        text: 'Explore Residential Vastu',
+        href: getPermalink('/services/residential-vastu'),
+        variant: 'primary',
+      },
+    ]}
+  />
+</Layout>

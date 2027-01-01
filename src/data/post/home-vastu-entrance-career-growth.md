@@ -8,15 +8,16 @@ image: https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?ixlib=rb-4.0
 category: Vastu Tips
 contentType: vastu
 contentWorkflow:
-  stage: approved
+  stage: essence-reverified
   domainSkill: skill-domain-classifier
   socialSkill: skill-social-media-gate
   finalSkill: skill-essence-reverify
   claimStatus: verifiable
   humanized: true
   claimReferences:
-    - Traditional Vastu guidance on entrance direction, placement, and the condition of the doorway
-    - User-provided home-office career scenario and non-demolition remedy framing
+    - https://mahavastu.com/faqs-checkmyvastu/
+    - https://mahavastu.com/wp-content/uploads/2022/12/MahaVastu-16Zones-Audit-Suggestions.pdf
+    - https://vastukimaya.com/blog/how-a-vastu-consultant-uses-a-compass/
 tags:
   - home vastu
   - vastu for career growth
@@ -35,9 +36,9 @@ Imagine Neha and Rohan, two senior developers working from home. Both deliver qu
 
 This difference is not proof that one home entrance creates a promotion or blocks a career. It is a useful reason to look at how each home supports movement, focus, communication, and the start of the working day.
 
-## A home consultation: when the entrance feels blocked
+## When the entrance feels blocked
 
-During a home Vastu consultation, Rohan described a familiar work-from-home concern: strong effort, but limited visibility and an unsettled work routine.
+In this example, Rohan has a familiar work-from-home concern: strong effort, but limited visibility and an unsettled work routine.
 
 The main entrance to his home was dark and crowded with shoes, delivery cartons, spare items, and unused furniture. The door could not open fully because of items kept nearby, and the route from the entrance toward the home-office area was difficult to move through.
 
@@ -47,11 +48,9 @@ The first observation was not that the entrance had “stolen” a promotion. It
 
 ### 1. Direction and exact placement
 
-East, North, and North-East entrances are often given positive consideration in traditional Vastu. East is commonly associated with visibility and new beginnings, North with opportunities and financial activity, and North-East with openness and clarity.
+A Vastu entrance review considers the doorway’s exact position, the shape of the home, and the path from the entrance to the home office. Two doors can both face east and occupy different positions on their floor plans.
 
-These are traditional associations, not guarantees of a promotion or business result. A proper review also considers the exact position of the door on the wall, the shape of the home, the entrance path, and the relationship between the main entrance and the home-office area.
-
-The direction should be measured from the centre of the home with a reliable compass. The main entrance and the door to a home-office room may point in different directions, so they should not be treated as the same entrance.
+Record the direction you face when looking straight out from inside the main door. On the north-marked floor plan, locate the doorway in relation to the centre of the home. Use the [house-facing direction guide](../vastu/house-facing-directions/) to record those details separately. Label the home-office door separately if it matters to the layout.
 
 ### 2. The approach to the door
 
@@ -98,7 +97,7 @@ Vastu can help you reflect on how a space supports your routine. It cannot repla
 
 ## A simple first step
 
-Stand at the centre of your home and use a reliable compass to understand the main entrance direction. Then walk toward the door as a visitor would. Notice the light, the path, the door movement, the nameplate, and the first impression.
+Mark the main doorway and its outward bearing on your floor plan. Then walk toward the door as a visitor would. Notice the light, the path, the door movement, the nameplate, and the first impression.
 
 If the entrance feels dark, crowded, or difficult to use, begin by clearing and maintaining it. A thoughtful entrance review can be a practical first step toward a more organised and welcoming home-work environment.
 
