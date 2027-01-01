@@ -1,0 +1,69 @@
+---
+import Layout from '~/layouts/PageLayout.astro';
+import HeroText from '~/components/widgets/HeroText.astro';
+import CallToAction from '~/components/widgets/CallToAction.astro';
+import { getPermalink } from '~/utils/permalinks';
+
+const metadata = {
+  title: 'Find a Property’s Entrance Direction in Vastu',
+  description:
+    'Find your home’s main entrance direction for Vastu. Mark the centre on your floor plan, stand there facing the main door and take a compass reading.',
+};
+---
+
+<Layout metadata={metadata}>
+  <HeroText
+    title="How to find the entrance direction of a property in Vastu"
+    subtitle="Stand at the centre of your home, face the main door and write down what the compass shows."
+  />
+
+  <article
+    class="prose prose-md lg:prose-xl dark:prose-invert mx-auto max-w-3xl px-4 sm:px-6 prose-headings:text-heading prose-a:text-link dark:prose-a:text-default"
+  >
+    <h2>How to take the compass reading</h2>
+    <ol>
+      <li>
+        <strong>Find the centre on your floor plan.</strong> Use the
+        <a href={getPermalink('/vastu/find-the-centre-of-a-floor-plan')}>guide to finding the centre of a house plan</a
+        >, then locate that spot in your home.
+      </li>
+      <li>
+        <strong>Stand at the centre and face the middle of the main doorway.</strong> Use the door where you enter the home
+        you marked on the plan. In a flat, that’s your own front door. If you’re checking a plot separately, use the plot
+        centre and its main gate.
+      </li>
+      <li>
+        <strong>Hold the compass flat and point it straight ahead.</strong> Write down the exact degree shown while you’re
+        facing the door from the centre.
+      </li>
+    </ol>
+
+    <h2>What if a wall is in the way?</h2>
+    <p>
+      Draw a straight line on the plan from the centre to the middle of the doorway. If you can stand at the centre, use
+      that line to work out which way to face. If the centre is somewhere you can’t stand, or the compass reading keeps
+      changing, share the marked plan for review. Keep the north arrow on the plan if it has one.
+    </p>
+
+    <h2>Why write down the exact reading?</h2>
+    <p>
+      Two homes can have their main doors on the same side. If one door is closer to a corner, you may face a different
+      way from the centre to look at it. The compass reading tells us where that particular door sits in relation to the
+      centre of the home.
+    </p>
+
+    <p>
+      Keep the plan for other checks too, such as
+      <a href={getPermalink('/vastu/study-room-and-home-office')}>where to place a study or home-office desk</a>.
+    </p>
+    <p>For further reading, see <cite>MahaVastu Handbook</cite> by Khushdeep Bansal.</p>
+  </article>
+
+  <CallToAction
+    title="Review your home’s entrance"
+    subtitle="Share your plan with the centre and main door marked, along with your compass reading if you have one."
+    actions={[
+      { text: 'Explore Residential Vastu', href: getPermalink('/services/residential-vastu'), variant: 'primary' },
+    ]}
+  />
+</Layout>

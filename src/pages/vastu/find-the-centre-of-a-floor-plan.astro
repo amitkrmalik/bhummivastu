@@ -1,0 +1,78 @@
+---
+import Layout from '~/layouts/PageLayout.astro';
+import HeroText from '~/components/widgets/HeroText.astro';
+import CallToAction from '~/components/widgets/CallToAction.astro';
+import { getPermalink } from '~/utils/permalinks';
+
+const metadata = {
+  title: 'How to Find the Centre of a House Plan in Vastu',
+  description:
+    'Find the centre of your house or flat on a floor plan. Follow simple steps for a square or rectangular home and see what to do with an L-shaped plan.',
+};
+---
+
+<Layout metadata={metadata}>
+  <HeroText
+    title="How to find the centre of a house plan in Vastu"
+    subtitle="On a square or rectangular plan, join the opposite corners. Where the lines cross is the centre."
+  />
+
+  <article
+    class="prose prose-md lg:prose-xl dark:prose-invert mx-auto max-w-3xl px-4 sm:px-6 prose-headings:text-heading prose-a:text-link dark:prose-a:text-default"
+  >
+    <h2>Mark the centre of a square or rectangular home</h2>
+    <ol>
+      <li><strong>Trace the outside edge of your home</strong> on a copy of a floor plan drawn to scale.</li>
+      <li>
+        <strong>Draw a straight line</strong> from one corner to the opposite corner. Join the other two corners the same
+        way.
+      </li>
+      <li><strong>Mark the spot where the lines cross.</strong> That’s the centre of the shape you traced.</li>
+    </ol>
+    <p>Look at where the mark falls on the plan. Use nearby walls or doorways to find the same spot in your home.</p>
+
+    <h2>Which edge should I trace?</h2>
+    <ul>
+      <li>
+        <strong>For a flat,</strong> start with the outline of your own unit. Leave the shared hallway and lift lobby outside
+        it.
+      </li>
+      <li>
+        <strong>For a house,</strong> start with the outside edge of the house. Use the site survey boundary when you’re checking
+        the plot itself.
+      </li>
+    </ul>
+    <p>
+      Label any balcony, open courtyard or extension on the plan. Including one can move the centre, so check which
+      areas belong in your outline before marking it. If your home changes shape from floor to floor, keep each floor
+      plan handy and mark the floor with the main door.
+    </p>
+
+    <h2>What if my home is L-shaped?</h2>
+    <p>Once you’ve settled on the outline, you can find the balance point of that shape with a piece of card.</p>
+    <ol>
+      <li>
+        Copy the outline from the floor plan onto a piece of card that’s the same thickness throughout. Cut out the
+        shape.
+      </li>
+      <li>
+        Hang the card by one spot near its edge. From the same spot, hang a string with a small weight and draw along
+        the string.
+      </li>
+      <li>Repeat from a different spot so the lines cross. Copy that mark back onto your plan.</li>
+    </ol>
+    <p>
+      If you’re unsure which edge to use, or the mark falls in a wall or outside the home, keep it on the plan for a
+      review. The same point is your starting place for
+      <a href={getPermalink('/vastu/find-the-entrance-of-a-property')}>finding the entrance direction</a>.
+    </p>
+  </article>
+
+  <CallToAction
+    title="Review your home’s floor plan"
+    subtitle="Share your floor plan and the outline you traced."
+    actions={[
+      { text: 'Explore Residential Vastu', href: getPermalink('/services/residential-vastu'), variant: 'primary' },
+    ]}
+  />
+</Layout>

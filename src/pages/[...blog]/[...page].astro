@@ -45,6 +45,27 @@ const metadata = {
     >
       Vastu &amp; Astrology Blog
     </Headline>
+    {
+      currentPage === 1 && (
+        <nav aria-label="Vastu guides" class="mb-8 flex flex-wrap justify-center gap-x-6 gap-y-3 text-sm font-medium">
+          <a
+            class="text-link underline dark:text-default"
+            href={getPermalink('/vastu/find-the-centre-of-a-floor-plan')}
+          >
+            Find the centre of a floor plan
+          </a>
+          <a
+            class="text-link underline dark:text-default"
+            href={getPermalink('/vastu/find-the-entrance-of-a-property')}
+          >
+            Find the main entrance direction
+          </a>
+          <a class="text-link underline dark:text-default" href={getPermalink('/vastu/study-room-and-home-office')}>
+            Study room and home office Vastu
+          </a>
+        </nav>
+      )
+    }
     <BlogList posts={page.data} />
     <Pagination prevUrl={page.url.prev} nextUrl={page.url.next} />
     <!--
