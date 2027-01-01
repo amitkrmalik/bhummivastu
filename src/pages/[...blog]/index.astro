@@ -43,9 +43,34 @@ const metadata = merge(
   },
   { ...(post?.metadata ? { ...post.metadata, canonical: post.metadata?.canonical || url } : {}) }
 ) as MetaData;
+
+const imageSrc = typeof image === 'string' ? image : image?.src;
+const articleSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BlogPosting',
+  mainEntityOfPage: metadata.canonical || url,
+  headline: post.title,
+  description: post.excerpt,
+  datePublished: post.publishDate.toISOString(),
+  dateModified: post.updateDate?.toISOString(),
+  image: imageSrc ? new URL(imageSrc, url).href : undefined,
+  author: post.author
+    ? {
+        '@type': 'Person',
+        name: post.author,
+        url: post.author === 'Minu Saini' ? getCanonical(getPermalink('/about')) : undefined,
+      }
+    : undefined,
+};
 ---
 
 <Layout metadata={metadata}>
+  <script
+    is:inline
+    slot="head"
+    type="application/ld+json"
+    set:html={JSON.stringify(articleSchema).replace(/</g, '\\u003c')}
+  />
   <SinglePost post={{ ...post, image: image }} url={url}>
     {post.Content ? <post.Content /> : <Fragment set:html={post.content || ''} />}
   </SinglePost>

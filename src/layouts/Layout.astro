@@ -1,7 +1,7 @@
 ---
 import '~/assets/styles/tailwind.css';
 
-import { I18N } from 'astrowind:config';
+import { I18N, SITE } from 'astrowind:config';
 import { getAsset, getCanonical, getPermalink } from '~/utils/permalinks';
 
 import CommonMeta from '~/components/common/CommonMeta.astro';
@@ -24,8 +24,16 @@ export interface Props {
 
 const { metadata = {} } = Astro.props;
 const { language, textDirection } = I18N;
-const siteUrl = String(getCanonical(getPermalink('/')));
-const imageUrl = String(getCanonical(getAsset('/images/media/hero-image-minu.jpeg')));
+const homePath = getPermalink('/');
+const siteUrl = getCanonical(homePath);
+const isHome = Astro.url.pathname === homePath;
+const imageUrl = new URL(getAsset('/images/media/hero-image-minu.jpeg'), siteUrl).href;
+const websiteSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: SITE.name,
+  url: siteUrl,
+};
 const localBusinessSchema = {
   '@context': 'https://schema.org',
   '@type': 'ProfessionalService',
@@ -70,6 +78,7 @@ const localBusinessSchema = {
 
     <!-- Comment the line below to disable View Transitions -->
     <ClientRouter fallback="swap" />
+    <slot name="head" />
   </head>
 
   <body class="antialiased text-default bg-page tracking-tight">
@@ -77,6 +86,7 @@ const localBusinessSchema = {
 
     <!-- LocalBusiness Structured Data -->
     <script is:inline type="application/ld+json" set:html={JSON.stringify(localBusinessSchema)} />
+    {isHome && <script is:inline type="application/ld+json" set:html={JSON.stringify(websiteSchema)} />}
 
     <!-- WhatsApp Floating Button -->
     <a
