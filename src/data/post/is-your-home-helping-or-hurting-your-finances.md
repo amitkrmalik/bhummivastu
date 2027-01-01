@@ -14,7 +14,6 @@ contentWorkflow:
   claimStatus: verifiable
   humanized: true
   claimReferences:
-    - MahaVastu wealth-zone guidance for North, North-East, and South-East
     - Case-based recommendations from practical home and workplace audits
 tags:
   - vastu for wealth
