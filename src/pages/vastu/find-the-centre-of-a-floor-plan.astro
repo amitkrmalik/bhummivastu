@@ -7,7 +7,7 @@ import { getPermalink } from '~/utils/permalinks';
 const metadata = {
   title: 'How to Find the Centre of a House Plan in Vastu',
   description:
-    'Find the centre of a house, flat or plot on a scaled plan. Use diagonals for rectangles and a worked area-weighted example for an L-shaped floor plan.',
+    'Find the centre of a house, flat or plot for Vastu. Draw diagonals on a rectangular plan or try a card cutout for an L-shaped layout.',
 };
 ---
 
@@ -22,8 +22,8 @@ const metadata = {
   >
     <p>
       For a square or rectangular floor plan, draw a line between each pair of opposite corners. The lines cross at the
-      geometric centre of that outline. For an irregular plan, confirm which areas belong in the outline first. The
-      outline you choose determines the point you will use to measure the entrance and map the rooms.
+      centre of that outline. For an irregular plan, confirm which areas belong in the outline first. In Vastu, this
+      centre is the point from which you measure the entrance and mark the directional zones.
     </p>
 
     <h2>Choose the boundary you are assessing</h2>
@@ -68,17 +68,25 @@ const metadata = {
           >
         </div>
       </div>
-      <figcaption>
-        An illustrative 8 m × 6 m rectangle. The centre is 4 m across and 3 m up from the lower-left corner.
-      </figcaption>
+      <figcaption>The diagonals meet at the centre of this rectangular floor plan.</figcaption>
     </figure>
 
-    <h2>Check the geometric centre of an L-shaped outline</h2>
+    <h2>Try a card cutout for an L-shaped plan</h2>
     <p>
-      Once the outline is agreed, divide it into non-overlapping rectangles. Find the centre and area of each rectangle.
-      Measure their horizontal and vertical positions from the same starting point, then average each coordinate using
-      the areas as weights. This gives the <strong>area centroid</strong>, or geometric centre of the traced shape.
+      Look at the two arms of the L. The larger part of the outline draws the balance point toward it. You can mark that
+      point with a card cutout once you have agreed on the outline for the Vastu assessment.
     </p>
+    <ol>
+      <li>Trace the agreed outline from the scaled plan onto a piece of card of even thickness, then cut it out.</li>
+      <li>
+        Hang the cutout freely from one point on its edge. Hang a weighted thread from the same point and trace the line
+        it makes on the card.
+      </li>
+      <li>
+        Repeat from another edge so the two lines cross. Mark their intersection as the balance point and transfer it to
+        your plan.
+      </li>
+    </ol>
 
     <figure>
       <div class="not-prose mx-auto max-w-sm px-2">
@@ -87,7 +95,7 @@ const metadata = {
           aria-hidden="true"
         >
           <div class="row-span-2 flex items-start justify-center border-2 border-default/60 bg-primary/5 px-1 pt-3">
-            A · 4 m × 6 m
+            Larger section
           </div>
           <div
             class="flex items-center justify-center border-r border-t border-dashed border-default/40 px-1 text-muted"
@@ -95,7 +103,7 @@ const metadata = {
             Outside outline
           </div>
           <div class="flex items-center justify-center border-2 border-l-0 border-default/60 bg-primary/10 px-1">
-            B · 4 m × 2 m
+            Smaller section
           </div>
           <span
             class="absolute left-[37.5%] top-[58.333%] size-3 -translate-x-1/2 -translate-y-1/2 rounded-full bg-accent dark:bg-default"
@@ -105,27 +113,14 @@ const metadata = {
           >
         </div>
       </div>
-      <figcaption>
-        An illustrative L-shaped plan. Rectangle B adjoins the lower-right side of A. Measure across and up from the
-        drawing’s lower-left corner.
-      </figcaption>
+      <figcaption>The balance point sits toward the larger section of this L-shaped outline.</figcaption>
     </figure>
 
-    <ul>
-      <li>Rectangle A has an area of 24 m² and a centre 2 m across and 3 m up.</li>
-      <li>Rectangle B has an area of 8 m² and a centre 6 m across and 1 m up.</li>
-      <li>
-        The combined centre is <strong>3 m across</strong>
-        <span>(24 × 2 + 8 × 6) ÷ 32</span> and <strong>2.5 m up</strong>
-        <span>(24 × 3 + 8 × 1) ÷ 32</span>.
-      </li>
-    </ul>
     <p>
-      The calculation gives the centre of the outline you traced. Practitioners use different conventions for irregular
-      plans. For example, completing this L-shape to an 8 m × 6 m reference rectangle would give a centre 4 m across and
-      3 m up. That calculation uses the completed rectangle as its boundary. Confirm the outline and method for the
-      Vastu assessment before choosing the reference point. If the agreed centre falls in a void or outside the traced
-      outline, keep it marked on the plan for the entrance calculation.
+      Some Vastu practitioners draw a reference rectangle around an irregular outline. On this plan, filling the missing
+      corner on paper shifts the centre toward that corner. Confirm which outline to use before assessing the entrance.
+      If the agreed centre falls in a void or outside the footprint, leave it marked on the plan and take the bearing
+      from the drawing.
     </p>
 
     <h2>Measure the main entrance from the marked centre</h2>
@@ -134,28 +129,6 @@ const metadata = {
       <a href={getPermalink('/vastu/find-the-entrance-of-a-property')}>property entrance direction guide</a>
       to draw the line to the main door and record its exact bearing.
     </p>
-
-    <h2>References</h2>
-    <ul>
-      <li>
-        <a href="https://mahavastu.com/faqs-checkmyvastu/"
-          >MahaVastu guidance on locating the centre and gridding a scaled plan</a
-        >
-      </li>
-      <li>
-        <a href="https://learninglab.rmit.edu.au/physics/advanced-dynamics-statics/centroids/"
-          >RMIT University’s guide to geometric centroids</a
-        >
-      </li>
-      <li>
-        <a href="https://engineeringstatics.org/composite-parts.html"
-          >Engineering Statics on combining areas and accounting for cutouts</a
-        >
-      </li>
-      <li>
-        <a href="https://vedicology.com/brahmasthan/">Vedicology on centre conventions for different floor plans</a>
-      </li>
-    </ul>
   </article>
 
   <CallToAction

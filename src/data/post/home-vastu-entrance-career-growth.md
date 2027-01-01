@@ -15,8 +15,8 @@ contentWorkflow:
   claimStatus: verifiable
   humanized: true
   claimReferences:
-    - https://mahavastu.com/faqs-checkmyvastu/
-    - https://mahavastu.com/wp-content/uploads/2022/12/MahaVastu-16Zones-Audit-Suggestions.pdf
+    - Traditional Vastu guidance on entrance direction, placement, and the condition of the doorway
+    - User-provided home-office career scenario and non-demolition remedy framing
 tags:
   - home vastu
   - vastu for career growth
@@ -37,7 +37,7 @@ This difference is not proof that one home entrance creates a promotion or block
 
 ## When the entrance feels blocked
 
-In this example, Rohan has a familiar work-from-home concern: strong effort, but limited visibility and an unsettled work routine.
+In this example, Rohan faces a familiar work-from-home concern: strong effort, limited visibility and an unsettled work routine.
 
 The main entrance to his home was dark and crowded with shoes, delivery cartons, spare items, and unused furniture. The door could not open fully because of items kept nearby, and the route from the entrance toward the home-office area was difficult to move through.
 
@@ -47,9 +47,11 @@ The first observation was not that the entrance had “stolen” a promotion. It
 
 ### 1. Direction and exact placement
 
-A Vastu entrance review considers the doorway’s exact position, the shape of the home, and the path from the entrance to the home office. Two doors on east walls can have different bearings when measured from the centres of their respective homes.
+East, North, and North-East entrances are often given positive consideration in traditional Vastu. East is commonly associated with visibility and new beginnings, North with opportunities and financial activity, and North-East with openness and clarity.
 
-Start by [finding the centre of the house or flat on its floor plan](../vastu/find-the-centre-of-a-floor-plan/). Stand at that point, face the main door on the home’s boundary and record the exact compass degree. The [entrance direction guide](../vastu/find-the-entrance-of-a-property/) shows how to mark that bearing on the plan.
+These are traditional associations, not guarantees of a promotion or business result. A proper review also considers the exact position of the door on the wall, the shape of the home, the entrance path, and the relationship between the main entrance and the home-office area.
+
+First, [find the centre of the home on the floor plan](../vastu/find-the-centre-of-a-floor-plan/). Stand at that point, face the main door on the home’s boundary and record the exact compass degree. The [entrance direction guide](../vastu/find-the-entrance-of-a-property/) shows how to mark this bearing. Record the home-office door separately if it matters to the review.
 
 ### 2. The approach to the door
 
@@ -96,7 +98,7 @@ Vastu can help you reflect on how a space supports your routine. It cannot repla
 
 ## A simple first step
 
-Mark the home’s centre, the main doorway and the compass degree from the centre to the door. Then walk toward the door as a visitor would. Notice the light, the path, the door movement, the nameplate, and the first impression.
+Stand at the centre you marked on the plan, face the main door and note its compass degree. Then walk toward the door as a visitor would. Notice the light, the path, the door movement, the nameplate, and the first impression.
 
 If the entrance feels dark, crowded, or difficult to use, begin by clearing and maintaining it. A thoughtful entrance review can be a practical first step toward a more organised and welcoming home-work environment.
 
